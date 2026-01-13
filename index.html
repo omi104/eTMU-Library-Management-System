@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Library Management System</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f4f6f8;
+        }
+
+        /* HEADER */
+        .header {
+            background: #2c3e50;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .header img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #fff;
+            margin-bottom: 10px;
+        }
+
+        .header h1 {
+            margin: 10px 0 5px;
+        }
+
+        .header p {
+            margin: 0;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        /* CONTAINER */
+        .container {
+            width: 95%;
+            max-width: 1200px;
+            margin: 40px auto;
+        }
+
+        /* GRID */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        /* CARD BUTTON */
+        .card {
+            background: #ffffff;
+            padding: 26px 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 22px rgba(0,0,0,0.15);
+        }
+
+        .card a {
+            text-decoration: none;
+            color: #2c3e50;
+            font-size: 18px;
+            font-weight: 600;
+            display: block;
+        }
+
+        .card span {
+            display: block;
+            margin-top: 10px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            padding: 15px;
+            color: #777;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <!-- Replace this image with your own -->
+    <img src="images/logo.jpg" width="30" alt="Library Image">
+
+    <h1>eTMU Library Management System</h1>
+    <p>Simple • Organized • Efficient</p>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+    <div class="grid">
+
+        <div class="card">
+            <a href="add_book.html">
+        <img src="images/add_book.png" width="50"><br>
+        Add New Book
+    </a>
+            <span>Add a new book title</span>
+        </div>
+
+        <div class="card">
+            <a href="add_book_copies.php">
+        <img src="images/add_copy.png" width="50"><br>
+        Add Book Copy
+    </a>
+            <span>Add copies of existing books</span>
+        </div>
+
+        <div class="card">
+            <a href="add_user.html">
+        <img src="images/add_user.png" width="50"><br>
+        Add New User
+    </a>
+            <span>Register library members</span>
+        </div>
+
+        <div class="card">
+            <a href="borrow_book.php">
+        <img src="images/borrow.png" width="50"><br>
+        Borrow Book
+    </a>
+            <span>Issue books to users</span>
+        </div>
+
+        <div class="card">
+            <a href="return_book.php">
+        <img src="images/return.png" width="50"><br>
+        Return Book
+    </a>
+            <span>Receive returned books</span>
+        </div>
+
+        <div class="card">
+            <a href="view_books.php">
+        <img src="images/view_books.png" width="50"><br>
+        View All Books
+    </a>
+            <span>Inventory & availability</span>
+        </div>
+
+        <div class="card">
+            <a href="view_users.php">
+        <img src="images/view_users.png" width="50"><br>
+        View All Users
+    </a>
+            <span>User list & current borrow count</span>
+        </div>
+
+        <div class="card">
+            <a href="user_details.php">
+        <img src="images/user_details.png" width="50"><br>
+        User Details
+    </a>
+            <span>Borrowing history & status</span>
+        </div>
+		
+		<div class="card">
+            <a href="book_details.php">
+        <img src="images/user_details.png" width="50"><br>
+        Book Details
+    </a>
+            <span>Borrowing history & status</span>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    © 2026 Library Management System
+</div>
+
+</body>
+</html>

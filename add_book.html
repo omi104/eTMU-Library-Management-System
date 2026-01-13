@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Book</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f4f6f8;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 60px auto;
+            background: #ffffff;
+            padding: 30px 35px;
+            border-radius: 10px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #2c3e50;
+        }
+
+        label {
+            font-weight: 600;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            margin-bottom: 18px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #007bff;
+            box-shadow: 0 0 5px rgba(0,123,255,0.3);
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #007bff;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        .note {
+            font-size: 13px;
+            color: #666;
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .back {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .back a {
+            text-decoration: none;
+            color: #007bff;
+            font-weight: 600;
+        }
+
+        .back a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h2>📘 Add New Book</h2>
+
+    <form action="add_book.php" method="post">
+
+        <label>ISBN</label>
+        <input type="text" name="isbn" placeholder="Enter ISBN">
+
+        <label>Title</label>
+        <input type="text" name="title" placeholder="Enter book title" required>
+
+        <label>Author</label>
+        <input type="text" name="author" placeholder="Enter author name">
+
+        <label>Publisher</label>
+        <input type="text" name="publisher" placeholder="Enter publisher">
+
+        <label>Year</label>
+        <input type="number" name="year" placeholder="Publication year">
+
+        <label>Number of Copies</label>
+        <input type="number" name="copies" min="0" placeholder="Enter number of copies" required>
+
+        <button type="submit">Save Book</button>
+    </form>
+
+    <div class="note">
+        You can add copies later if needed.
+    </div>
+
+    <div class="back">
+        <a href="index.html">⬅ Back to Home</a>
+    </div>
+
+</div>
+
+</body>
+</html>
